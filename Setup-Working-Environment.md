@@ -9,3 +9,5 @@ OR
 - python3.10 -m pip install virtualenv
 - which python3.10 -> To get the location for the python version
 - python3.10 -m virtualenv --python=<python_version_location> <env_name>
+- Activate environment
+- pip install -r requirements.txt
